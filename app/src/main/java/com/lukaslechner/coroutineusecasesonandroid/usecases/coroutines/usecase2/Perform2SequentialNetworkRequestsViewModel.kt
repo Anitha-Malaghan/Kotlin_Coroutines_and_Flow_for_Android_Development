@@ -11,7 +11,7 @@ class Perform2SequentialNetworkRequestsViewModel(
 
     fun perform2SequentialNetworkRequest() {
        uiState.value = UiState.Loading
-
+        // Code was there already
         viewModelScope.launch{
             try {
                 val recentVersions = mockApi.getRecentAndroidVersions()
