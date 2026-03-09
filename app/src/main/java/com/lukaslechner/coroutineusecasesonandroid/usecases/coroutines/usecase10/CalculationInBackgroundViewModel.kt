@@ -24,7 +24,8 @@ class CalculationInBackgroundViewModel : BaseViewModel<UiState>() {
                 resultString = result.toString()
             }
 
-            uiState.value = UiState.Success(resultString,computationDuration,stringConversionDuration)
+            uiState.value =
+                UiState.Success(resultString,computationDuration,stringConversionDuration)
 
 
         }
@@ -35,6 +36,9 @@ class CalculationInBackgroundViewModel : BaseViewModel<UiState>() {
             for (i in 1..number) {
                 factorial = factorial.multiply(BigInteger.valueOf(i.toLong()))
             }
+        //To show factorial function continued execution after clearing the viewmodel
+            Timber.d("Calculating Factorial Completed!")
+        // updation made in the use case 11
             factorial
     }
 
